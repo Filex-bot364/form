@@ -1,0 +1,2276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanzania Tour operator</title>
+    <!-- Font Awesome link for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <style>
+        /* Inline CSS for easy copy-pasting */
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+        }
+
+        section.top-bar {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            background-color: #4453;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 15px;
+            /* Reduce padding to fit the screen */
+            z-index: 1000;
+            height: 50px;
+            /* Default height */
+            box-sizing: border-box;
+            /* Ensures padding doesn't cause overflow */
+        }
+
+        section.top-bar a {
+            color: #2f5c44;
+            text-decoration: none;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+        }
+
+        section.top-bar .whatsapp {
+            font-size: 18px;
+            margin-right: 10px;
+        }
+
+        section.top-bar .inquire-btn {
+            background-color: #FFD700;
+            color: #fff;
+            padding: 8px 16px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        section.top-bar .inquire-btn:hover {
+            background-color: #FFB300;
+        }
+
+        /* Responsive styling for mobile */
+        @media (max-width: 600px) {
+            section.top-bar {
+                flex-direction: row;
+                justify-content: space-between;
+                height: 40px;
+                /* Reduced height for mobile */
+                padding: 5px 10px;
+            }
+
+            section.top-bar a {
+                font-size: 14px;
+                margin-right: 10px;
+            }
+
+            section.top-bar .inquire-btn {
+                font-size: 14px;
+                padding: 6px 12px;
+            }
+        }
+
+        /* Mobile-friendly layout (horizontal, reduced height) */
+        @media (max-width: 400px) {
+            section.top-bar {
+                flex-direction: row;
+                justify-content: space-between;
+                height: 35px;
+                /* Even smaller height for very small devices */
+                padding: 5px;
+            }
+
+            section.top-bar .whatsapp,
+            section.top-bar .inquire-btn {
+                font-size: 14px;
+            }
+
+            section.top-bar a {
+                margin: 0 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sticky top bar section -->
+    <section class="top-bar">
+        <!-- WhatsApp contact -->
+        <a href="https://wa.me/2550772350147" target="_blank">
+            <i class="fab fa-whatsapp whatsapp"></i>
+            <b>+255 77 235 0147</b>
+        </a>
+
+        <!-- Inquire Now button -->
+        <button class="inquire-btn" onclick="window.location.href='your_inquire_page_url';"
+            style="font-family: 'poppins', sans-serif;">INQUIRE NOW</button>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- ✅ Navigation Menu Section -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="01.png" alt="Tanzania nomad Logo" loading="eager">
+            </div>
+
+            <!-- Desktop Menu -->
+            <ul class="nav-links" style="font-family: 'poppins', sans-serif;">
+                <li><a href="index.php" class="active"><b>HOME</b></a></li>
+                <li><a href="safari.php"><b>SAFARI</b></a></li>
+                <li><a href="Trekking.php"><b>TREKKING</b></a></li>
+                <li><a href="zanzibar.php"><b>ZANZIBAR</b></a></li>
+                <li><a href="country.php"><b>OTHER COUNTRY</b></a></li>
+                <li><a href="day.php"><b>DAY TRIPS</b></a></li>
+            </ul>
+
+            <!-- Hamburger Icon -->
+            <div class="hamburger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+
+        <!-- Mobile Slide Menu -->
+        <div class="mobile-menu" id="mobileMenu" style="font-family: 'poppins', sans-serif;">
+            <ul>
+                <li><a href="index.php" class="active"><b>HOME</b></a></li>
+                <li><a href="safari.php"><b>SAFARI</b></a></li>
+                <li><a href="Trekking.php"><b>TREKKING</b></a></li>
+                <li><a href="zanzibar.php"><b>ZANZIBAR</b></a></li>
+                <li><a href="country.php"><b>OTHER COUNTRY</b></a></li>
+                <li><a href="day.php"><b>DAY TRIPS</b></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ✅ Styles -->
+    <style>
+        /* Navbar base */
+        .navbar {
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: #f4f1ea;
+            /* dark blue */
+            z-index: 9999;
+            /* ensures it is above hero */
+            font-family: 'Georgia', serif;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+        }
+
+        .logo span {
+            color: #fff;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* Desktop menu */
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links li a {
+            color: #3b2f2f;
+            text-decoration: none;
+            font-size: 15px;
+            padding: 6px 8px;
+            transition: color 0.3s, border-bottom 0.3s;
+        }
+
+        .nav-links li a:hover,
+        .nav-links li a.active {
+            color: #a84d02ff;
+            border-bottom: 2px solid #3d2008ff;
+        }
+
+        /* Hamburger icon */
+        .hamburger {
+            display: none;
+            color: #000;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Mobile menu */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 70%;
+            height: 100vh;
+            background: #f4f1ea;
+            z-index: 10000;
+            padding-top: 80px;
+            transition: left 0.4s ease;
+        }
+
+        .mobile-menu ul {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        .mobile-menu ul li {
+            margin: 20px 0;
+        }
+
+        .mobile-menu ul li a {
+            color: #3b2f2f;
+            text-decoration: none;
+            font-size: 18px;
+            display: block;
+            transition: color 0.3s;
+        }
+
+        .mobile-menu ul li a:hover,
+        .mobile-menu ul li a.active {
+            color: #f4a261;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: block;
+            }
+        }
+    </style>
+
+    <!-- ✅ Script -->
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            if (menu.style.left === "0%") {
+                menu.style.left = "-100%";
+            } else {
+                menu.style.left = "0%";
+            }
+        }
+    </script>
+
+
+
+
+
+
+    <section class="hero-safari">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>Discover the Unexpected</h1>
+            <p>
+                Experience Tanzania’s magic — from endless savannahs to mountain peaks.
+                Every journey with us is a story of adventure, beauty, and unforgettable memories.
+            </p>
+
+            <div class="hero-rating">
+                <div class="stars">★★★★★</div>
+                <p>Traveller’s Choice 2025</p>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#tours" class="btn-main">Explore Tours</a>
+                <a href="#plan" class="btn-outline">Plan a Trip</a>
+            </div>
+        </div>
+
+        <style>
+            /* --- Base Layout --- */
+            .hero-safari {
+                position: relative;
+                background: url('1 (19).webp') center/cover no-repeat;
+                height: 80vh;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                color: #fff;
+                font-family: 'Poppins', sans-serif;
+                overflow: hidden;
+            }
+
+            .hero-overlay {
+                position: absolute;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.45);
+                z-index: 1;
+            }
+
+            .hero-content {
+                position: relative;
+                z-index: 2;
+                max-width: 600px;
+                margin-left: 8%;
+                animation: fadeSlide 1.5s ease;
+            }
+
+            .hero-content h1 {
+                font-family: 'Chewy', cursive;
+                font-size: 3rem;
+                color: #f7d774;
+                letter-spacing: 1px;
+                margin-bottom: 15px;
+            }
+
+            .hero-content p {
+                font-size: 1.15rem;
+                line-height: 1.7;
+                color: #f2f2f2;
+                margin-bottom: 25px;
+            }
+
+            /* --- Rating Section --- */
+            .hero-rating {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                margin-bottom: 30px;
+                flex-wrap: wrap;
+            }
+
+            .stars {
+                color: gold;
+                font-size: 1.3rem;
+                letter-spacing: 3px;
+            }
+
+            .hero-rating p {
+                margin: 0;
+                font-size: 0.95rem;
+                font-weight: 500;
+            }
+
+            /* --- Buttons --- */
+            .hero-buttons {
+                display: flex;
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+
+            .btn-main {
+                background: #d4a017;
+                color: #fff;
+                padding: 14px 36px;
+                border-radius: 40px;
+                text-decoration: none;
+                font-weight: 600;
+                transition: 0.3s ease;
+            }
+
+            .btn-main:hover {
+                background: #f7d774;
+                color: #1b1b1b;
+            }
+
+            .btn-outline {
+                border: 2px solid #f7d774;
+                color: #f7d774;
+                padding: 13px 34px;
+                border-radius: 40px;
+                text-decoration: none;
+                font-weight: 600;
+                transition: 0.3s ease;
+            }
+
+            .btn-outline:hover {
+                background: #f7d774;
+                color: #1b1b1b;
+            }
+
+            /* --- Animations --- */
+            @keyframes fadeSlide {
+                from {
+                    opacity: 0;
+                    transform: translateY(40px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            /* --- Responsive Design (Mobile-First) --- */
+            @media (max-width: 768px) {
+                .hero-safari {
+                    justify-content: center;
+                    text-align: center;
+                    height: 70vh;
+                    background-position: center;
+                }
+
+                .hero-content {
+                    margin: 0 20px;
+                    max-width: 90%;
+                }
+
+                .hero-content h1 {
+                    font-size: 2.2rem;
+                    line-height: 1.2;
+                }
+
+                .hero-content p {
+                    font-size: 1rem;
+                }
+
+                .btn-main,
+                .btn-outline {
+                    padding: 12px 26px;
+                    font-size: 0.95rem;
+                }
+            }
+
+            @media (max-width: 480px) {
+                .hero-safari {
+                    height: 60vh;
+                }
+
+                .hero-content h1 {
+                    font-size: 1.9rem;
+                }
+
+                .hero-content p {
+                    font-size: 0.95rem;
+                }
+            }
+
+            /* --- Optional cinematic zoom effect --- */
+            .hero-safari::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: inherit;
+                background-size: cover;
+                z-index: 0;
+                animation: zoomIn 25s ease-in-out infinite alternate;
+                transform-origin: center;
+            }
+
+            @keyframes zoomIn {
+                from {
+                    transform: scale(1);
+                }
+
+                to {
+                    transform: scale(1.08);
+                }
+            }
+        </style>
+    </section>
+
+
+
+
+
+
+    <section class="tanzania-nomad">
+        <div class="nomad-container">
+            <h2>About Tanzania Nomad</h2>
+            <p>
+                Tanzania Nomad works closely with registered and professional tour operators to deliver authentic travel
+                experiences across Tanzania, Kenya, Uganda, and Rwanda. From safaris and mountain treks to Zanzibar
+                beach escapes and cultural adventures, we ensure every journey reflects quality, care, and a deep
+                connection with Africa’s landscapes and people.
+            </p>
+
+            <div class="nomad-buttons">
+                <a href="#" class="btn-country">Kenya</a>
+                <a href="#" class="btn-country">Uganda</a>
+                <a href="#" class="btn-country">Rwanda</a>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .tanzania-nomad {
+            background: #f8edb1ff;
+            color: #5e2525ff;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .tanzania-nomad h2 {
+            font-size: 2.3rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            color: #3a2f1e;
+            letter-spacing: 1px;
+        }
+
+        .tanzania-nomad p {
+            max-width: 780px;
+            margin: 0 auto 50px;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            color: #4b4b4b;
+        }
+
+        .nomad-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-country {
+            background: transparent;
+            border: 1.5px solid #3a2f1e;
+            color: #3a2f1e;
+            padding: 12px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-country:hover {
+            background: #3a2f1e;
+            color: #f5f3ee;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 768px) {
+            .tanzania-nomad {
+                padding: 70px 20px;
+            }
+
+            .tanzania-nomad h2 {
+                font-size: 1.9rem;
+            }
+
+            .tanzania-nomad p {
+                font-size: 0.95rem;
+                line-height: 1.7;
+            }
+
+            .btn-country {
+                padding: 10px 28px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+
+
+
+
+
+
+
+
+    <!-- Enriching Exploration Section -->
+    <section style="background:#7a5a15ff; padding:80px 20px; font-family:'Georgia', serif;">
+        <div style="max-width:1200px; margin:0 auto;">
+
+            <!-- Section Heading -->
+            <h2
+                style="text-align:center; font-size:2.4rem; font-weight:700; color:#fff; margin-bottom:60px; line-height:1.3; font-family:'chewy', cursive;">
+                <b> TANZANIA NATURAL WONDERS</b>
+
+            </h2>
+
+            <div class="zigzag">
+
+                <!-- Row 1: Great Migration -->
+                <div class="row" style="font-family: 'poppins', sans-serif;">
+                    <div class="col image">
+                        <img src="1 (13).webp" alt="Great Migration Serengeti" loading="lazy">
+                    </div>
+                    <div class="col text">
+                        <h3>Take front row seats to witness the Great Migration</h3>
+                        <p>
+                            The Great Migration is one of the world’s most extraordinary wildlife spectacles, unfolding
+                            annually across the Serengeti plains. Millions of wildebeest, zebras, and gazelles thunder
+                            across rivers and landscapes in search of greener pastures, while predators lie in wait,
+                            creating dramatic scenes of survival. This timeless journey is a reminder of the raw beauty
+                            and resilience of nature. Standing at the heart of this spectacle gives you a rare chance to
+                            connect deeply with the cycle of life.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Row 2: Big Five -->
+                <div class="row reverse" style="font-family: 'poppins', sans-serif;">
+                    <div class="col image">
+                        <img src="1 (20).webp" alt="Big Five Safari" loading="lazy">
+                    </div>
+                    <div class="col text">
+                        <h3>Encounter the legendary Big Five on untamed safaris</h3>
+                        <p>
+                            Tanzania offers an unrivaled opportunity to meet Africa’s legendary Big Five: lion, leopard,
+                            elephant, rhino, and buffalo. Roaming through national parks and reserves, these animals
+                            represent the strength and mystery of the wild. Guided safaris let you safely admire their
+                            behavior, from lions commanding the plains to elephants nurturing their herds. Witnessing
+                            them in their natural habitats is a privilege that connects travelers with the essence of
+                            Africa’s untamed spirit, leaving memories that endure for a lifetime.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Row 3: Zanzibar Beaches -->
+                <div class="row" style="font-family: 'poppins', sans-serif;">
+                    <div class="col image">
+                        <img src="zz.webp" alt="Zanzibar Beaches" loading="lazy">
+                    </div>
+                    <div class="col text">
+                        <h3>Unwind along Zanzibar’s turquoise shores and golden sands</h3>
+                        <p>
+                            Zanzibar is a paradise where turquoise waters meet white sandy beaches, creating the perfect
+                            destination for relaxation and cultural exploration. Beyond the coastline, you can explore
+                            spice plantations, taste exotic flavors, and stroll through Stone Town’s labyrinthine alleys
+                            filled with history and heritage. The island’s rhythm blends vibrant traditions with
+                            laid-back beach charm. Whether you’re sunbathing, snorkeling in coral reefs, or embracing
+                            Swahili culture, Zanzibar provides a sanctuary for the senses and an inspiring contrast to
+                            mainland adventures.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Row 4: Kilimanjaro -->
+                <div class="row reverse" style="font-family: 'poppins', sans-serif;">
+                    <div class="col image">
+                        <img src="1 (23).webp" alt="Mount Kilimanjaro" loading="lazy">
+                    </div>
+                    <div class="col text">
+                        <h3>Conquer Africa’s highest peak, Mount Kilimanjaro</h3>
+                        <p>
+                            Rising majestically above the African plains, Mount Kilimanjaro invites adventurers from
+                            around the world to test their endurance and embrace its breathtaking beauty. The trek to
+                            its summit takes you through diverse ecosystems, from lush rainforests to alpine deserts and
+                            finally to its snow-capped peak. Reaching Uhuru Peak is not just a physical accomplishment
+                            but a spiritual experience, rewarding climbers with panoramic views and a profound sense of
+                            achievement. Kilimanjaro is more than a mountain; it is an inspiring journey.
+                        </p>
+                    </div>
+                    </1123div>
+
+                </div>
+            </div>
+
+            <style>
+                .zigzag .row {
+                    display: flex;
+                    align-items: center;
+                    gap: 40px;
+                    margin-bottom: 80px;
+                }
+
+                .zigzag .row.reverse {
+                    flex-direction: row-reverse;
+                }
+
+                .zigzag .col {
+                    flex: 1;
+                }
+
+                .zigzag img {
+                    width: 100%;
+                    height: 420px;
+                    object-fit: cover;
+                    border: 8px solid #fff;
+                    /* safari brown decorative border */
+                    box-shadow: 0 8px 20px rgba(56, 14, 14, 0.2);
+                    transition: transform 0.4s ease;
+                }
+
+                .zigzag img:hover {
+                    transform: scale(1.05);
+                }
+
+                .zigzag .text h3 {
+                    font-size: 1.7rem;
+                    font-weight: 700;
+                    color: #ffd06cff;
+                    margin-bottom: 18px;
+                    border-left: 5px solid #ffd06cff;
+                    padding-left: 12px;
+                }
+
+                .zigzag .text p {
+                    font-size: 1rem;
+                    line-height: 1.7;
+                    color: #fff;
+                    text-align: justify;
+                }
+
+                @media(max-width: 900px) {
+
+                    .zigzag .row,
+                    .zigzag .row.reverse {
+                        flex-direction: column;
+                    }
+
+                    .zigzag img {
+                        height: 280px;
+                    }
+
+                    .zigzag .text h3 {
+                        text-align: center;
+                        border-left: none;
+                        border-bottom: 4px solid #a0522d;
+                        padding: 0 0 8px;
+                    }
+
+                    .zigzag .text p {
+                        text-align: center;
+                    }
+                }
+            </style>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="packages">
+        <h2>Your Guide to Tanzania's Wonders</h2>
+        <h3>Your Dream Trip, Our Expertise</h3>
+
+        <div class="package-grid">
+
+            <!-- Package 1 -->
+            <div class="package-card" style="background-image: url('1 (7).webp');">
+                <div class="package-overlay"></div>
+                <span class="package-price" style="font-family: 'poppins', sans-serif;">From $2100 USD</span>
+                <div class="package-info">
+                    <h4 style="font-family: 'poppins', sans-serif;">7 Days Safari</h4>
+                    <p style="font-family: 'poppins', sans-serif;">Discover Serengeti & Ngorongoro with expert guides.
+                    </p>
+                    <a href="package.php?id=10" class="package-arrow">→</a>
+                </div>
+            </div>
+
+            <!-- Package 2 -->
+            <div class="package-card" style="background-image: url('1 (12).webp');">
+                <div class="package-overlay"></div>
+                <span class="package-price" style="font-family: 'poppins', sans-serif;">From $2500 USD</span>
+                <div class="package-info">
+                    <h4 style="font-family: 'poppins', sans-serif;">11 Days Safari & Zanzibar</h4>
+                    <p style="font-family: 'poppins', sans-serif;">Best of both worlds: wildlife and tropical beaches.
+                    </p>
+                    <a href="package.php?id=20" class="package-arrow">→</a>
+                </div>
+            </div>
+
+            <!-- Package 3 -->
+            <div class="package-card" style="background-image: url('1 (2).webp');">
+                <div class="package-overlay"></div>
+                <span class="package-price" style="font-family: 'poppins', sans-serif;">From $3200 USD</span>
+                <div class="package-info">
+                    <h4 style="font-family: 'poppins', sans-serif;">9 Days Kilimanjaro Trek</h4>
+                    <p style="font-family: 'poppins', sans-serif;">Challenge yourself on Africa’s tallest mountain.</p>
+                    <a href="package.php?id=30" class="package-arrow">→</a>
+                </div>
+            </div>
+
+            <!-- Package 4 -->
+            <div class="package-card" style="background-image: url('1 (6).webp');">
+                <div class="package-overlay"></div>
+                <span class="package-price" style="font-family: 'poppins', sans-serif;">From $1800 USD</span>
+                <div class="package-info">
+                    <h4 style="font-family: 'poppins', sans-serif;">5 Days Ngorongoro</h4>
+                    <p style="font-family: 'poppins', sans-serif;">Unforgettable crater safari with abundant wildlife.
+                    </p>
+                    <a href="package.php?id=40" class="package-arrow">→</a>
+                </div>
+            </div>
+
+            <!-- Package 5 -->
+            <div class="package-card" style="background-image: url('1 (19).webp');">
+                <div class="package-overlay"></div>
+                <span class="package-price" style="font-family: 'poppins', sans-serif;">From $1500 USD</span>
+                <div class="package-info">
+                    <h4 style="font-family: 'poppins', sans-serif;">4 Days Tarangire Safari</h4>
+                    <p style="font-family: 'poppins', sans-serif;">Experience giant elephant herds in wild landscapes.
+                    </p>
+                    <a href="package.php?id=50" class="package-arrow">→</a>
+                </div>
+            </div>
+
+            <!-- Package 6 -->
+            <div class="package-card" style="background-image: url('1 (11).webp');">
+                <div class="package-overlay"></div>
+                <span class="package-price" style="font-family: 'poppins', sans-serif;">From $2700 USD</span>
+                <div class="package-info">
+                    <h4 style="font-family: 'poppins', sans-serif;">10 Days Luxury Safari</h4>
+                    <p style="font-family: 'poppins', sans-serif;">Stay in exclusive lodges across iconic parks.</p>
+                    <a href="package.php?id=60" class="package-arrow">→</a>
+                </div>
+            </div>
+
+            <!-- Package 7 -->
+            <div class="package-card" style="background-image: url('1 (4).webp');">
+                <div class="package-overlay"></div>
+                <span class="package-price" style="font-family: 'poppins', sans-serif;">From $2300 USD</span>
+                <div class="package-info">
+                    <h4 style="font-family: 'poppins', sans-serif;">7 Day Zanzibar Escape</h4>
+                    <p style="font-family: 'poppins', sans-serif;">White-sand beaches and spice island experiences.</p>
+                    <a href="package.php?id=70" class="package-arrow">→</a>
+                </div>
+            </div>
+
+            <!-- Package 8 -->
+            <div class="package-card" style="background-image: url('1 (28).webp');">
+                <div class="package-overlay"></div>
+                <span class="package-price" style="font-family: 'poppins', sans-serif;">From $3000 USD</span>
+                <div class="package-info">
+                    <h4 style="font-family: 'poppins', sans-serif;">14 Days Tanzania Explorer</h4>
+                    <p style="font-family: 'poppins', sans-serif;">All highlights: Serengeti, Kilimanjaro & Zanzibar.
+                    </p>
+                    <a href="package.php?id=80" class="package-arrow">→</a>
+                </div>
+            </div>
+
+
+
+        </div>
+
+        <style>
+            .packages {
+                background: #fff;
+                padding: 60px 20px;
+                text-align: center;
+            }
+
+            .packages h2 {
+                font-family: 'Montserrat', sans-serif;
+                font-size: 2.5rem;
+                color: #355e3b;
+                margin-bottom: 5px;
+                font-weight: 800;
+            }
+
+            .packages h3 {
+                font-family: 'Chewy', cursive;
+                font-size: 1.3rem;
+                color: #4b2e1f;
+                margin-bottom: 40px;
+            }
+
+            .package-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 25px;
+                max-width: 1300px;
+                margin: 0 auto;
+            }
+
+            .package-card {
+                position: relative;
+                overflow: hidden;
+                border-radius: 12px;
+                min-height: 280px;
+                display: flex;
+                align-items: flex-end;
+                background-size: cover;
+                background-position: center;
+                color: #fff;
+            }
+
+            .package-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.7));
+            }
+
+            .package-info {
+                position: relative;
+                padding: 20px;
+                text-align: left;
+                z-index: 2;
+            }
+
+            .package-price {
+                position: absolute;
+                top: 15px;
+                right: 15px;
+                background: #f6b436;
+                color: #2b1a0f;
+                padding: 6px 14px;
+                font-size: 0.9rem;
+                font-weight: 600;
+                border-radius: 4px;
+            }
+
+            .package-info h4 {
+                font-size: 1.3rem;
+                margin: 0 0 5px;
+                font-weight: 700;
+            }
+
+            .package-info p {
+                font-size: 0.95rem;
+                margin-bottom: 10px;
+                line-height: 1.4;
+                color: #f1f1f1;
+            }
+
+            .package-arrow {
+                display: inline-block;
+                background: #c47c2c;
+                color: #fffcfbff;
+                border-radius: 50%;
+                padding: 8px 12px;
+                font-size: 1rem;
+                text-decoration: none;
+                transition: background 0.3s;
+            }
+
+            .package-arrow:hover {
+                background: #f6b436;
+                color: #fff;
+            }
+
+            @media (max-width: 768px) {
+                .packages h2 {
+                    font-size: 2rem;
+                }
+
+                .package-card {
+                    min-height: 250px;
+                }
+            }
+        </style>
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- 🌍 TANZANIA DESTINATIONS SECTION -->
+    <section class="tanzania-destinations">
+        <div class="dest-heading">
+            <h2 style="font-family:'chewy', cursive;"><b>Tanzania Destinations</b></h2>
+            <div style="width:90px; height:3px; background:#302509ff; margin:0 auto 30px; border-radius:2px;"></div>
+
+            <p>
+                Explore Tanzania’s most iconic attractions — from endless savannahs and tropical beaches to majestic
+                peaks.
+                Each destination offers a unique adventure that defines the soul of African exploration and natural
+                beauty.
+            </p>
+        </div>
+
+        <div class="dest-row">
+            <!-- Serengeti -->
+            <div class="dest-item">
+                <img src="1 (13).webp" alt="Serengeti National Park">
+                <div class="dest-info">
+                    <h3>Serengeti National<br> Park</h3>
+                    <p>Witness the Great Migration and iconic wildlife scenes across vast golden plains.</p>
+                    <a href="serengeti.html" class="arrow"><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Zanzibar -->
+            <div class="dest-item">
+                <img src="zz.webp" alt="Zanzibar Island">
+                <div class="dest-info">
+                    <h3>Zanzibar Island</h3>
+                    <p>Relax on pristine beaches and discover the cultural heritage of Stone Town.</p>
+                    <a href="zanzibar.html" class="arrow"><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Kilimanjaro -->
+            <div class="dest-item">
+                <img src="1 (19).webp" alt="Mount Kilimanjaro">
+                <div class="dest-info">
+                    <h3>Mount Kilimanjaro</h3>
+                    <p>Climb Africa’s highest peak and experience the thrill of world-class adventure.</p>
+                    <a href="kilimanjaro.html" class="arrow"><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Tarangire -->
+            <div class="dest-item">
+                <img src="1 (8).webp" alt="Tarangire National Park">
+                <div class="dest-info">
+                    <h3>Tarangire National<br> Park</h3>
+                    <p>Experience massive elephant herds and magical baobab landscapes in quiet wilderness.</p>
+                    <a href="tarangire.html" class="arrow"><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🌿 STYLES -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Montserrat:wght@700&display=swap');
+
+        .tanzania-destinations {
+            background-color: #dac777ff;
+            padding: 100px 6%;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .dest-heading {
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto 60px;
+        }
+
+        .dest-heading h2 {
+            color: #302509ff;
+            font-size: clamp(2.2rem, 4vw, 2.8rem);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .dest-heading p {
+            font-size: 1.05rem;
+            color: #fff;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* GRID LAYOUT */
+        .dest-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .dest-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 14px;
+        }
+
+        .dest-item img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            filter: brightness(65%);
+            transition: transform 0.6s ease, filter 0.3s ease;
+        }
+
+        /* Overlay Info */
+        .dest-info {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            color: #fff;
+            padding: 30px;
+            background: linear-gradient(to top, rgba(11, 30, 79, 0.7), rgba(11, 30, 79, 0.1));
+            text-align: left;
+        }
+
+        .dest-info h3 {
+            font-family: 'poppins', sans-serif;
+            font-size: 1.4rem;
+            color: #ffe489ff;
+            margin-bottom: 10px;
+        }
+
+        .dest-info p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            max-width: 85%;
+        }
+
+        /* Arrow Button */
+        .arrow {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: #fff;
+            color: #0b1e4f;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .arrow:hover {
+            background-color: #ddc433ff;
+            color: #0b1e4f;
+            transform: translateX(6px);
+        }
+
+        /* Hover Effects */
+        .dest-item:hover img {
+            transform: scale(1.1);
+            filter: brightness(55%);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .dest-row {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .dest-item img {
+                height: 380px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .tanzania-destinations {
+                padding: 70px 5%;
+            }
+
+            .dest-row {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .dest-item img {
+                height: 350px;
+            }
+
+            .dest-info {
+                padding: 25px;
+            }
+
+            .arrow {
+                width: 40px;
+                height: 40px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+
+
+    <section class="when-to-go">
+        <div class="container">
+            <h2 style="font-family:'chewy', cursive;"><b>WHEN TO GO TO TANZANIA</b></h2>
+            <p class="intro" style="font-family: 'poppins', sans-serif;">
+                Tanzania’s beauty unfolds differently across the year. Choose the right season to match your dream
+                experience, whether safari, trekking, migration, or beaches.
+            </p>
+
+            <!-- Tabs -->
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="migration" style="font-family: 'poppins', sans-serif;">Great
+                    Migration</button>
+                <button class="tab-btn" data-tab="trekking">Trekking</button>
+                <button class="tab-btn" data-tab="safari">Safari</button>
+                <button class="tab-btn" data-tab="zanzibar">Zanzibar</button>
+            </div>
+
+            <!-- Panels -->
+            <div class="tab-content">
+
+                <!-- Great Migration -->
+                <div class="tab-panel active" id="migration" style="font-family: 'poppins', sans-serif; ">
+                    <p style="color: #fff;">
+                        The Great Migration is a year-round wonder. January–March brings calving in the Southern
+                        Serengeti.
+                        June–July hosts dramatic Grumeti crossings, while August–October reveals the iconic Mara River
+                        challenges.
+                        November–December sees herds return south. Each season highlights a unique rhythm of life and
+                        survival,
+                        making every visit unforgettable for wildlife enthusiasts and photographers alike.
+                    </p>
+                    <div class="images-row">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.vHwU6qG75z4CIRx-0EATfQHaE6?pid=Api"
+                            alt="Great Migration" />
+                        <img src="1 (6).webp" alt="Zebra Serengeti" />
+                    </div>
+                    <button class="book-btn">Book Now →</button>
+                </div>
+
+                <!-- Trekking -->
+                <div class="tab-panel" id="trekking" style="font-family: 'poppins', sans-serif;">
+                    <p style="color: #fff;">
+                        Trekking in Tanzania peaks in January–March and June–October, offering clear skies and
+                        breathtaking views.
+                        Kilimanjaro climbers enjoy stunning sunrises and crisp conditions, while Mount Meru rewards
+                        adventurers with rugged beauty.
+                        April–May is rainy and less ideal, but November offers quieter trails despite occasional
+                        showers.
+                        Each season on the slopes reveals a rewarding blend of challenge, landscape, and accomplishment
+                        for trekkers.
+                    </p>
+                    <div class="images-row">
+                        <img src="1 (21).webp" alt="Kilimanjaro Trekking" />
+                        <img src="1 (2).webp" alt="Tanzania Mountain" />
+                    </div>
+                    <button class="book-btn">Book Now →</button>
+                </div>
+
+                <!-- Safari -->
+                <div class="tab-panel" id="safari" style="font-family: 'poppins', sans-serif;">
+                    <p style="color: #fff;">
+                        Safari experiences shine in June–October when wildlife gathers around rivers and plains.
+                        Predators thrive,
+                        making game drives thrilling. The green season, November–March, brings lush landscapes, bird
+                        migrations,
+                        and newborn animals across the parks. April–May’s long rains mean quieter lodges and tranquil
+                        scenery.
+                        Each season offers its own story—whether action-packed predator scenes or peaceful natural
+                        beauty.
+                    </p>
+                    <div class="images-row">
+                        <img src="1 (11).webp" alt="Lion Safari" />
+                        <img src="1 (9).webp" alt="Elephant Safari" />
+                    </div>
+                    <button class="book-btn">Book Now →</button>
+                </div>
+
+                <!-- Zanzibar -->
+                <div class="tab-panel" id="zanzibar" style="font-family: 'poppins', sans-serif;">
+                    <p style="color: #fff;">
+                        Zanzibar is idyllic from December–February and June–October, with clear waters perfect for
+                        diving and relaxation.
+                        March–May brings long rains, ideal for quiet escapes and lower prices. November has light
+                        showers but sunny skies,
+                        balancing value and beauty. Whether exploring spice plantations or relaxing on white beaches,
+                        Zanzibar offers charm
+                        and warmth in every season of the year.
+                    </p>
+                    <div class="images-row">
+                        <img src="1 (4).webp" alt="Zanzibar Beach" />
+                        <img src="1 (10).webp" alt="Zanzibar Ocean" />
+                    </div>
+                    <button class="book-btn">Book Now →</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .when-to-go {
+            background: #d0df80ff;
+            padding: 80px 20px;
+            font-family: 'Georgia', serif;
+            color: #222;
+        }
+
+        .when-to-go h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .when-to-go h2::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: #c47c2c;
+            margin: 10px auto 30px;
+        }
+
+        .when-to-go .intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 40px;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #444;
+        }
+
+        .tab-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background: none;
+            border: 2px solid #c47c2c;
+            padding: 10px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: #222;
+        }
+
+        .tab-btn.active,
+        .tab-btn:hover {
+            background: #c47c2c;
+            color: #fff;
+        }
+
+        .tab-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .tab-panel {
+            display: none;
+            background: #555028ff;
+            padding: 25px;
+            border: 1px solid #fff;
+            transition: max-height 0.5s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        .tab-panel p {
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .images-row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .images-row img {
+            width: 100%;
+            max-width: 48%;
+            border: 2px solid #c47c2c;
+        }
+
+        .book-btn {
+            display: inline-block;
+            background: #c47c2c;
+            color: #fff;
+            padding: 10px 22px;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            transition: 0.3s ease;
+        }
+
+        .book-btn:hover {
+            background: #a86521;
+        }
+
+        @media(max-width:768px) {
+            .images-row {
+                flex-direction: column;
+            }
+
+            .images-row img {
+                max-width: 100%;
+            }
+        }
+    </style>
+
+    <script>
+        const tabs = document.querySelectorAll(".tab-btn");
+        const panels = document.querySelectorAll(".tab-panel");
+
+        tabs.forEach(tab => {
+            tab.addEventListener("click", () => {
+                tabs.forEach(btn => btn.classList.remove("active"));
+                tab.classList.add("active");
+                panels.forEach(panel => panel.classList.remove("active"));
+                document.getElementById(tab.dataset.tab).classList.add("active");
+            });
+        });
+    </script>
+
+
+
+
+
+    <section
+        style="background:#f4f1ea; padding:100px 20px; font-family:'Georgia', serif; color:#000; text-align:center;">
+        <div style="max-width:900px; margin:0 auto;">
+            <!-- Heading -->
+            <h2 class="fade-in"
+                style="font-size:2.8rem; font-weight:700; margin-bottom:20px; position:relative; display:inline-block; font-family: 'chewy', cursive;">
+                Your Tanzania Adventure Awaits
+                <span
+                    style="display:block; width:70px; height:4px; background:#c47c2c; margin:12px auto 0; border-radius:2px;"></span>
+            </h2>
+
+            <!-- Paragraph -->
+            <p class="fade-in"
+                style="font-size:1.1rem; line-height:1.8; margin-top:40px; text-align:justify; font-family: 'poppins', sans-serif;">
+                Book with us to experience Tanzania like never before. From thrilling safaris and majestic wildlife
+                encounters to serene Zanzibar beaches and the awe-inspiring Kilimanjaro, every moment is crafted to
+                delight and inspire. Our licensed guides ensure your journey is safe, seamless, and unforgettable.
+                Embrace adventure, immerse in culture, and create lifelong memories — let us make your Tanzanian dreams
+                a reality.
+            </p>
+
+            <!-- Buttons -->
+            <div style="margin-top:35px; display:flex; justify-content:center; flex-wrap:wrap; gap:15px;">
+                <a href="#about"
+                    style="text-decoration:none; background:#2f5c44; color:white; padding:12px 30px; font-size:16px; border-radius:30px; transition:0.3s;">
+                    Discover More →
+                </a>
+                <a href="#plan"
+                    style="text-decoration:none; border:2px solid #c47c2c; color:#c47c2c; padding:12px 30px; font-size:16px; border-radius:30px; transition:0.3s;">
+                    Plan Your Trip
+                </a>
+            </div>
+
+            <!-- Fade-in animation -->
+            <style>
+                .fade-in {
+                    opacity: 0;
+                    transform: translateY(20px);
+                    animation: fadeInUp 1s forwards;
+                    animation-delay: 0.3s;
+                }
+
+                @keyframes fadeInUp {
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+
+                @media screen and (max-width:480px) {
+                    a[style*="flex:1 1"] {
+                        flex: 1 1 100%;
+                        max-width: 100%;
+                    }
+                }
+            </style>
+    </section>
+
+
+
+
+
+    <section
+        style="background:#fafafa; padding:80px 20px; font-family:'chewy', cursive; color:#222; position:relative; overflow:hidden;">
+        <div style="max-width:1000px; margin:0 auto; text-align:center; position:relative; z-index:2;">
+            <h2
+                style="font-size:2.5rem; font-weight:700; margin-bottom:20px; color:#1a3350; display:inline-block; position:relative;">
+                Serengeti Wonders
+                <span
+                    style="display:block; height:3px; width:60px; background:#c47c2c; margin:10px auto 0; border-radius:2px;"></span>
+            </h2>
+            <p
+                style="font-size:1.1rem; line-height:1.7; margin-bottom:40px; color:#444; max-width:750px; margin-left:auto; margin-right:auto; font-family:'poppins', sans-serif;">
+                Immerse yourself in the breathtaking Serengeti landscapes, iconic wildlife, and untamed safari
+                adventures.
+            </p>
+
+            <!-- Responsive video wrapper with object-fit -->
+            <div
+                style="position:relative; width:90%; max-width:900px; margin:0 auto; border-radius:12px; overflow:hidden; box-shadow:0 12px 30px rgba(0,0,0,0.15);">
+                <iframe src="https://www.youtube.com/embed/8JK226ac6Zc"
+                    title="Serengeti National Park | Iconic Wildlife of Africa"
+                    style="width:100%; height:100%; aspect-ratio:16/9; border:0; object-fit:cover;" loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <a href="#"
+                style="display:inline-block; margin-top:30px; padding:12px 28px; border:2px solid #c47c2c; color:#c47c2c; font-weight:600; text-decoration:none; border-radius:8px; transition:0.3s;">
+                Learn More →
+            </a>
+        </div>
+
+        <!-- Optional soft gradient overlay -->
+        <div
+            style="position:absolute; top:0; left:0; width:100%; height:100%; background:linear-gradient(to bottom, rgba(255,255,255,0.85), rgba(255,255,255,0.95)); z-index:1;">
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= WHY TRAVEL WITH US ================= -->
+    <section id="why-travel" class="why-travel">
+        <div class="why-overlay"></div>
+        <div class="why-container">
+            <h2 class="why-title" style="font-family:'chewy', cursive;">Why Travel With Us</h2>
+            <p class="why-subtitle" style="font-family: 'poppins', sans-serif;">Experience Tanzania like never before.
+                Here’s why travelers trust <strong>Tanzania nomad</strong> for unforgettable safaris, cultural
+                immersion, and personalized journeys.</p>
+
+            <div class="why-grid">
+                <!-- Reason 1 -->
+                <div class="why-item" style="font-family: 'poppins', sans-serif;">
+                    <div class="icon-circle"><i class="fas fa-binoculars"></i></div>
+                    <h3>Expert Safari Guides</h3>
+                    <p>Our guides possess unmatched knowledge of wildlife, ecosystems, and culture, ensuring every
+                        safari is immersive, safe, and full of rich storytelling that enhances your Tanzanian adventure.
+                    </p>
+                </div>
+
+                <!-- Reason 2 -->
+                <div class="why-item" style="font-family: 'poppins', sans-serif;">
+                    <div class="icon-circle"><i class="fas fa-leaf"></i></div>
+                    <h3>Eco-Friendly Practices</h3>
+                    <p>We minimize environmental impact with sustainable travel practices, eco-lodges, and conservation
+                        initiatives, ensuring that Tanzania’s extraordinary landscapes remain preserved for future
+                        generations of travelers.</p>
+                </div>
+
+                <!-- Reason 3 -->
+                <div class="why-item" style="font-family: 'poppins', sans-serif;">
+                    <div class="icon-circle"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Tailor-Made Itineraries</h3>
+                    <p>Every journey is customized to your preferences. Whether seeking photography, luxury, or cultural
+                        immersion, your safari is uniquely designed for maximum comfort, excitement, and memorable
+                        experiences.</p>
+                </div>
+
+                <!-- Reason 4 -->
+                <div class="why-item" style="font-family: 'poppins', sans-serif;">
+                    <div class="icon-circle"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Safety & Reliability</h3>
+                    <p>Your safety is paramount. From well-maintained vehicles to trusted accommodations, every detail
+                        is carefully managed so you can explore Tanzania with complete peace of mind and confidence.</p>
+                </div>
+
+                <!-- Reason 5 -->
+                <div class="why-item" style="font-family: 'poppins', sans-serif;">
+                    <div class="icon-circle"><i class="fas fa-users"></i></div>
+                    <h3>Local Expertise</h3>
+                    <p>Our deep knowledge of Tanzanian culture, wildlife, and landscapes allows us to provide authentic,
+                        immersive experiences that go beyond ordinary safaris and create lifelong memories.</p>
+                </div>
+
+                <!-- Reason 6 -->
+                <div class="why-item" style="font-family: 'poppins', sans-serif;">
+                    <div class="icon-circle"><i class="fas fa-star"></i></div>
+                    <h3>Trusted Reputation</h3>
+                    <p>With years of experience and glowing feedback from thousands of guests, Tanzania nomad is
+                        recognized for excellence, reliability, and providing unforgettable journeys across Tanzania’s
+                        most iconic destinations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= STYLES ================= -->
+    <style>
+        .why-travel {
+            position: relative;
+            background: url('1 (1).jpg') center/cover no-repeat;
+            padding: 100px 20px;
+            overflow: hidden;
+        }
+
+        .why-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 255, 255, 0.85);
+            /* clouded white overlay for visibility */
+        }
+
+        .why-container {
+            position: relative;
+            max-width: 1200px;
+            margin: auto;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .why-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #0a1f44;
+        }
+
+        .why-subtitle {
+            font-size: 1.1rem;
+            color: #333;
+            margin-bottom: 60px;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .why-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .why-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .icon-circle {
+            width: 70px;
+            height: 70px;
+            background: #fdd835;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+
+        .icon-circle i {
+            font-size: 1.8rem;
+            color: #0a1f44;
+        }
+
+        .why-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: #0a1f44;
+        }
+
+        .why-item p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            .why-title {
+                font-size: 2rem;
+            }
+
+            .why-subtitle {
+                font-size: 1rem;
+            }
+
+            .why-item {
+                padding: 25px 15px;
+            }
+        }
+    </style>
+
+    <!-- ================= FONT AWESOME ================= -->
+    <script src="https://kit.fontawesome.com/a2e0e6ad65.js" crossorigin="anonymous"></script>
+
+
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+
+
+
+
+
+    <section id="faq-home"
+        style="background: url('1 (10).webp') center/cover no-repeat; background-attachment: fixed; position: relative; padding: 70px 20px;">
+        <div style="background: rgba(0,0,0,0.65); position: absolute; top: 0; left: 0; right: 0; bottom: 0;"></div>
+
+        <div
+            style="position: relative; z-index: 2; max-width: 950px; margin: auto; color: #f1f1f1; font-family: 'Poppins', sans-serif;">
+            <h2 style="text-align: center; font-size: 32px; color: #d4af37; letter-spacing: 1px; margin-bottom: 35px;">
+                Frequently Asked Questions</h2>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">1. How do I book a tour with you?</button>
+                    <div class="faq-answer">You can easily book through our website’s “Plan a Trip” form or contact us
+                        directly via WhatsApp for quick assistance.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">2. What payment methods do you accept?</button>
+                    <div class="faq-answer">We accept major credit cards, mobile payments, and secure bank transfers.
+                        Payment details are shared after confirming your itinerary.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">3. Can I customize my travel package?</button>
+                    <div class="faq-answer">Yes! All our tours are fully customizable. You can choose destinations,
+                        accommodations, and activities that suit your style.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">4. Is it safe to travel around Tanzania?</button>
+                    <div class="faq-answer">Tanzania is safe for travelers. Our guides and team ensure your safety from
+                        arrival to departure throughout your journey.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">5. What should I pack for a safari?</button>
+                    <div class="faq-answer">Pack lightweight clothing, sun protection, comfortable shoes, and a good
+                        camera. Neutral colors work best for game drives.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">6. Do I need travel insurance?</button>
+                    <div class="faq-answer">Yes, we strongly recommend travel insurance to cover medical needs,
+                        cancellations, or lost luggage during your trip.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">7. When is the best time to visit Tanzania?</button>
+                    <div class="faq-answer">The dry season from June to October is ideal for wildlife safaris and beach
+                        vacations. The scenery is clear and vibrant.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">8. Do you arrange airport transfers?</button>
+                    <div class="faq-answer">Yes, we provide comfortable airport pick-up and drop-off services as part of
+                        your travel package or on request.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">9. Are your tours suitable for families?</button>
+                    <div class="faq-answer">Absolutely! We offer family-friendly itineraries with activities for all
+                        ages, ensuring fun and safety for everyone.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">10. How early should I book my trip?</button>
+                    <div class="faq-answer">We recommend booking at least 2–3 months in advance, especially for peak
+                        safari seasons, to secure your preferred dates.</div>
+                </div>
+            </div>
+        </div>
+
+        <style>
+            .faq-container {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .faq-item {
+                border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            }
+
+            .faq-question {
+                width: 100%;
+                text-align: left;
+                background: none;
+                border: none;
+                color: #f8f8f8;
+                font-size: 18px;
+                font-weight: 600;
+                padding: 15px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .faq-question:hover {
+                color: #d4af37;
+                letter-spacing: 0.3px;
+            }
+
+            .faq-answer {
+                max-height: 0;
+                overflow: hidden;
+                padding: 0 15px;
+                line-height: 1.6;
+                font-size: 15px;
+                color: #e0e0e0;
+                transition: all 0.5s ease;
+                text-align: left;
+            }
+
+            .faq-item.active .faq-answer {
+                max-height: 350px;
+                padding: 10px 15px 20px;
+            }
+
+            .faq-item.active .faq-question {
+                color: #d4af37;
+            }
+
+            @media (max-width: 768px) {
+                #faq-home {
+                    background-attachment: scroll;
+                    padding: 60px 15px;
+                }
+
+                .faq-question {
+                    font-size: 16px;
+                }
+
+                .faq-answer {
+                    font-size: 14.5px;
+                }
+            }
+        </style>
+
+        <script>
+            const faqs = document.querySelectorAll('.faq-item');
+            faqs.forEach(faq => {
+                faq.querySelector('.faq-question').addEventListener('click', () => {
+                    faqs.forEach(f => f !== faq && f.classList.remove('active'));
+                    faq.classList.toggle('active');
+                });
+            });
+        </script>
+    </section>
+
+
+
+
+
+    <!-- ================= HORIZONTAL FOOTER ================= -->
+    <footer class="footer-section">
+        <div class="footer-container">
+
+            <!-- Logo & Description -->
+            <div class="footer-top">
+                <img src="y.png" alt="Tanzania nomad Logo" class="footer-logo">
+                <p class="footer-desc">
+                    Explore Tanzania and East Africa with <strong>Tanzania nomad</strong>. We offer bespoke safaris,
+                    trekking adventures, and cultural experiences designed to create unforgettable memories.
+                </p>
+            </div>
+
+            <!-- Columns: Horizontal Layout -->
+            <div class="footer-columns">
+
+                <!-- Column 1: Top Destinations + Newsletter -->
+                <div class="footer-column">
+                    <h3>Top Destinations</h3>
+                    <ul>
+                        <li><a href="#serengeti">Serengeti NP</a></li>
+                        <li><a href="#kilimanjaro">Kilimanjaro Mt</a></li>
+                        <li><a href="#zanzibar">Zanzibar</a></li>
+                        <li><a href="#manyara">Manyara NP</a></li>
+                    </ul>
+                    <div class="footer-newsletter">
+                        <h4>Newsletter</h4>
+                        <form id="newsletterForm" action="#" method="POST">
+                            <input type="email" placeholder="Your email" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Column 2: Top Experiences -->
+                <div class="footer-column">
+                    <h3>Top Experiences</h3>
+                    <ul>
+                        <li><a href="#migration">Great Migration</a></li>
+                        <li><a href="#zanzibar-exp">Zanzibar Exploration</a></li>
+                        <li><a href="#kilimanjaro-exp">Kilimanjaro Trek</a></li>
+                        <li><a href="#safari-exp">Safari Adventure</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Useful Information -->
+                <div class="footer-column">
+                    <h3>Useful Information</h3>
+                    <ul>
+                        <li><a href="#health-entry">Health & Entry TZ</a></li>
+                        <li><a href="#safari-packing">Safari Packing List</a></li>
+                        <li><a href="#kilimanjaro-pack">Pack for Kilimanjaro</a></li>
+                        <li><a href="#visa-tz">Visa to Tanzania</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact + Social -->
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>Arusha, Tanzania</li>
+                        <li>P.O.BOX 352</li>
+                        <li>Email: <a href="mailto:tanzanianomad@gmail.com">tanzanianomad@gmail.com</a></li>
+                        <li>Phone: <a href="tel:+255620662313">+255 620 662 313</a></li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Section -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Tanzania nomad. All Rights Reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ================= STYLES ================= -->
+    <style>
+        .footer-section {
+            background-color: #0a1f44;
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+            padding: 60px 20px 30px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* Logo & Description */
+        .footer-top {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            width: 150px;
+            margin-bottom: 15px;
+        }
+
+        .footer-desc {
+            color: #ccc;
+            font-size: 0.95rem;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        /* Columns - Horizontal Flex */
+        .footer-columns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: space-between;
+        }
+
+        .footer-column {
+            flex: 1 1 220px;
+            min-width: 220px;
+        }
+
+        .footer-column h3 {
+            color: #fdd835;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .footer-column ul li a:hover {
+            color: #fdd835;
+        }
+
+        /* Newsletter inside first column */
+        .footer-newsletter h4 {
+            margin-top: 20px;
+            color: #fdd835;
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-newsletter form {
+            display: flex;
+            flex-direction: row;
+            max-width: 300px;
+        }
+
+        .footer-newsletter input {
+            flex: 1;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px 0 0 5px;
+            outline: none;
+        }
+
+        .footer-newsletter button {
+            padding: 8px 15px;
+            background: #fdd835;
+            border: none;
+            border-radius: 0 5px 5px 0;
+            color: #0a1f44;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .footer-newsletter button:hover {
+            background: #e6c300;
+        }
+
+        /* Contact & Social */
+        .contact-info li a {
+            color: #ccc;
+        }
+
+        .contact-info li a:hover {
+            color: #fdd835;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .footer-social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background: #fdd835;
+            color: #0a1f44;
+            border-radius: 50%;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        .footer-social a:hover {
+            transform: scale(1.1);
+        }
+
+        /* Bottom */
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #aaa;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .footer-columns {
+                justify-content: space-around;
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-columns {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-column {
+                flex: 1 1 100%;
+                max-width: 100%;
+                margin-bottom: 25px;
+            }
+
+            .footer-newsletter form {
+                flex-direction: column;
+            }
+
+            .footer-newsletter input,
+            .footer-newsletter button {
+                width: 100%;
+                margin-bottom: 8px;
+                border-radius: 5px;
+            }
+        }
+    </style>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a2e0e6ad65.js" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+    <!-- ================= FONT AWESOME ================= -->
+    <script src="https:/kit.fontawesome.com/a2e0e6ad65.js" crossorigin="anonymous"></script>
+
+
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <!-- Fixed Buttons at the Bottom-Right Corner -->
+    <div class="fixed-buttons">
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/255772350147" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i> contact us:
+        </a>
+
+        <!-- View Packages Button -->
+        <a href="#packages" class="view-packages-btn">
+            <i class="fas fa-clipboard-list"></i> View Packages
+        </a>
+    </div>
+
+    <!-- CSS for Fixed Bottom-Right Buttons -->
+    <style>
+        /* Style for the Fixed Bottom-Right Buttons */
+        .fixed-buttons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            z-index: 9999;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn,
+        .view-packages-btn {
+            background-color: #25D366;
+            color: white;
+            font-size: 1rem;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        /* WhatsApp Icon */
+        .whatsapp-btn i {
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+
+        /* View Packages Button Icon */
+        .view-packages-btn i {
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+
+        /* WhatsApp Button Hover */
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: scale(1.05);
+        }
+
+        /* New View Packages Button Color */
+        .view-packages-btn {
+            background-color: #1abc9c;
+            /* New color (Teal) */
+        }
+
+        /* View Packages Button Hover */
+        .view-packages-btn:hover {
+            background-color: #16a085;
+            /* Darker Teal */
+            transform: scale(1.05);
+        }
+
+        /* Responsive Design for Small Screens */
+        @media (max-width: 768px) {
+            .fixed-buttons {
+                gap: 15px;
+            }
+
+            .whatsapp-btn,
+            .view-packages-btn {
+                padding: 12px 20px;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .whatsapp-btn,
+            .view-packages-btn {
+                padding: 10px 15px;
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+
+</body>
+
+</html>
